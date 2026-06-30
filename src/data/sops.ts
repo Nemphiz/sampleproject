@@ -1,0 +1,60 @@
+import type { Sop } from "@/types";
+
+export const mockSops: Sop[] = [
+  {
+    id: "sop-001",
+    title: "Database Failover Runbook",
+    bucket: "System Admin",
+    lastReviewed: "2026-04-01T00:00:00Z",
+    owner: "J. Reyes",
+    status: "needs-review",
+  },
+  {
+    id: "sop-002",
+    title: "Patch Tuesday Procedure",
+    bucket: "System Admin",
+    lastReviewed: "2026-06-01T00:00:00Z",
+    owner: "J. Reyes",
+    status: "current",
+  },
+  {
+    id: "sop-003",
+    title: "Active Directory Recovery",
+    bucket: "System Admin",
+    lastReviewed: "2025-12-01T00:00:00Z",
+    owner: "J. Reyes",
+    status: "outdated",
+  },
+  {
+    id: "sop-004",
+    title: "BGP Peer Reset Procedure",
+    bucket: "Networking",
+    lastReviewed: "2026-05-15T00:00:00Z",
+    owner: "T. Okoro",
+    status: "current",
+  },
+  {
+    id: "sop-005",
+    title: "Firewall Rule Change Process",
+    bucket: "Networking",
+    lastReviewed: "2026-03-10T00:00:00Z",
+    owner: "A. Singh",
+    status: "needs-review",
+  },
+  {
+    id: "sop-006",
+    title: "VPN Tunnel Recovery",
+    bucket: "Networking",
+    lastReviewed: "2026-01-20T00:00:00Z",
+    owner: "T. Okoro",
+    status: "outdated",
+  },
+  {
+    id: "sop-007",
+    title: "New Employee Onboarding Checklist",
+    bucket: "Help Desk",
+    lastReviewed: "2026-06-10T00:00:00Z",
+    owner: "M. Carver",
+    status: "current",
+  },
+];
